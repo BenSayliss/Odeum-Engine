@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <ProjectGuid>{1AF527A8-22D4-4286-8D18-5ADA79790A4E}</ProjectGuid>
+    <RootNamespace>OdeumEngine</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>C:\GameDev\Audio\include;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <IncludePath>C:\GameDev\Audio\include;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\GameDev\vcpkg\packages\assimp_x64-windows\include;C:\GameDev\FMOD SoundSystem\FMOD Studio API Windows\api\core\inc;C:\GameDev\glm-0.9.9.8;C:\GameDev\VulkanSDK\1.2.148.1\Include;dxc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+      <LanguageStandard>Default</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d12.lib;dxgi.lib;%(AdditionalDependencies);fmod_vc.lib;fmodL_vc.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(WindowsSDK_LibraryPath_x64);%(AdditionalLibraryDirectories);C:\GameDev\FMOD SoundSystem\FMOD Studio API Windows\api\core\lib\x64</AdditionalLibraryDirectories>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>;C:\GameDev\Audio\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies);fmod_vc.lib;fmodL_vc.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Game\Scenes\AnimationTestScene.cpp" />
+    <ClCompile Include="Game\Scenes\CamScene.cpp" />
+    <ClCompile Include="Game\Scenes\AvoidScene.cpp" />
+    <ClCompile Include="Game\Components\InventoryComponent.cpp" />
+    <ClCompile Include="Game\Components\PlayerEffectsComponent.cpp" />
+    <ClCompile Include="Game\Components\PlayerMapComponent.cpp" />
+    <ClCompile Include="Game\GameObjects\Action.cpp" />
+    <ClCompile Include="Game\GameObjects\ActionQueue.cpp" />
+    <ClCompile Include="Game\GameObjects\Item.cpp" />
+    <ClCompile Include="Game\GameObjects\ItemRegistry.cpp" />
+    <ClCompile Include="Game\Scenes\Collecting3DScene.cpp" />
+    <ClCompile Include="Game\Scenes\DodgeFlyScene.cpp" />
+    <ClCompile Include="Game\Scenes\DodgeScene.cpp" />
+    <ClCompile Include="Game\Scenes\CollectingScene.cpp" />
+    <ClCompile Include="Game\Scenes\BattleScene.cpp" />
+    <ClCompile Include="Game\Scenes\ComboScene.cpp" />
+    <ClCompile Include="Game\Scenes\counting.cpp" />
+    <ClCompile Include="Engine\Core\SceneObjects.cpp" />
+    <ClCompile Include="Engine\CoreComponents\Ai.cpp" />
+    <ClCompile Include="App.cpp" />
+    <ClCompile Include="Engine\AI\ActionNode.cpp" />
+    <ClCompile Include="Engine\AI\Selector.cpp" />
+    <ClCompile Include="Engine\AI\Sequence.cpp" />
+    <ClCompile Include="Engine\NavMesh\NavMeshManager.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\D3DRenderer.cpp" />
+    <ClCompile Include="Engine\CoreComponents\BoxCollider.cpp" />
+    <ClCompile Include="Engine\CoreComponents\AudioSource.cpp" />
+    <ClCompile Include="Engine\Core\AudioHandler.cpp" />
+    <ClCompile Include="Engine\Math\CollisionDetection.cpp" />
+    <ClCompile Include="Engine\Math\CollisionHandler.cpp" />
+    <ClCompile Include="Engine\Math\OctSpatialPartition.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\CommandSignature.cpp" />
+    <ClCompile Include="Engine\CoreComponents\ColliderComponent.cpp" />
+    <ClCompile Include="Engine\CoreComponents\ComplexCollider.cpp" />
+    <ClCompile Include="Game\Components\Player.cpp" />
+    <ClCompile Include="Engine\CoreComponents\RenderComponent.cpp" />
+    <ClCompile Include="Engine\CoreComponents\SphereCollider.cpp" />
+    <ClCompile Include="Game\Scenes\BenScene.cpp" />
+    <ClCompile Include="Engine\ImGui\imgui.cpp" />
+    <ClCompile Include="Engine\ImGui\imgui_demo.cpp" />
+    <ClCompile Include="Engine\ImGui\imgui_draw.cpp" />
+    <ClCompile Include="Engine\ImGui\imgui_impl_dx12.cpp" />
+    <ClCompile Include="Engine\ImGui\imgui_impl_win32.cpp" />
+    <ClCompile Include="Engine\ImGui\imgui_widgets.cpp" />
+    <ClCompile Include="Engine\Rendering\Common\GraphicsCore.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\BufferAllocator.cpp" />
+    <ClCompile Include="Engine\Core\Input.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\Buffers\ColourBuffer.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\Buffers\DepthBuffer.cpp" />
+    <ClCompile Include="Engine\Core\Camera.cpp" />
+    <ClCompile Include="Engine\Core\CameraController.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\CommandListManager.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\DynamicDescriptorHeap.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\DescriptorAllocator.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\D3DCore.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\Buffers\D3DBuffer.cpp" />
+    <ClCompile Include="Engine\Core\Debug.cpp" />
+    <ClCompile Include="Engine\Core\Timer.cpp" />
+    <ClCompile Include="Engine\Core\OdeumEngine.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\CommandContext.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\PipelineState.cpp" />
+    <ClCompile Include="Engine\Core\GameObject.cpp" />
+    <ClCompile Include="Engine\CoreComponents\Rigidbody.cpp" />
+    <ClCompile Include="Game\Game1.cpp" />
+    <ClCompile Include="Game\Scenes\BombTossScene.cpp" />
+    <ClCompile Include="Game\Scenes\ButtonMashingScene.cpp" />
+    <ClCompile Include="Game\Scenes\GameScene.cpp" />
+    <ClCompile Include="Game\Scenes\GGJTestScene.cpp" />
+    <ClCompile Include="Game\Scenes\GuessScene.cpp" />
+    <ClCompile Include="Game\Scenes\MapScene.cpp" />
+    <ClCompile Include="Game\Scenes\RobScene.cpp" />
+    <ClCompile Include="Game\Scenes\StartScene.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\Model.cpp" />
+    <ClCompile Include="Engine\CoreComponents\KinematicMovement.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\LightSource.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\ParticleEffect.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\ParticleManager.cpp" />
+    <ClCompile Include="Engine\Core\JobSystem.cpp" />
+    <ClCompile Include="Engine\AI\Inverter.cpp" />
+    <ClCompile Include="Game\Scenes\MultiTaskingScene.cpp" />
+    <ClCompile Include="Game\GameObjects\Map.cpp" />
+    <ClCompile Include="Game\Scenes\MenuScene.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Engine\Core\Window.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\RootSignature.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\Buffers\PixelBuffer.cpp" />
+    <ClCompile Include="Engine\Core\SystemStack.cpp" />
+    <ClCompile Include="Engine\Core\TestRender.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\SceneGraph.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\TextureManager.cpp" />
+    <ClCompile Include="Engine\Rendering\DirectX12\Buffers\ReadbackBuffer.cpp" />
+    <ClCompile Include="Engine\Math\Transform.cpp" />
+    <ClCompile Include="Game\Scenes\QuickDrawScene.cpp" />
+    <ClCompile Include="Game\Components\StatComponent.cpp" />
+    <ClCompile Include="Game\Scenes\SpherePushingScene.cpp" />
+    <ClCompile Include="Game\Scenes\TreadmillScene.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Engine\Animation\Animation.h" />
+    <ClInclude Include="Engine\Animation\Animator.h" />
+    <ClInclude Include="Engine\Animation\Bone.h" />
+    <ClInclude Include="Game\Scenes\AnimationTestScene.h" />
+    <ClInclude Include="Game\Scenes\CamScene.h" />
+    <ClInclude Include="Game\Scenes\AvoidScene.h" />
+    <ClInclude Include="Engine\DataStructures\PriorityQueue.h" />
+    <ClInclude Include="Engine\DataStructures\SimpleGraph.h" />
+    <ClInclude Include="Game\Components\InventoryComponent.h" />
+    <ClInclude Include="Game\Components\PlayerEffectsComponent.h" />
+    <ClInclude Include="Game\Components\PlayerMapComponent.h" />
+    <ClInclude Include="Game\GameObjects\Action.h" />
+    <ClInclude Include="Game\GameObjects\ActionQueue.h" />
+    <ClInclude Include="Game\GameObjects\GameManager.h" />
+    <ClInclude Include="Game\GameObjects\Item.h" />
+    <ClInclude Include="Game\GameObjects\ItemRegistry.h" />
+    <ClInclude Include="Game\GameObjects\Observer.h" />
+    <ClInclude Include="Game\GameObjects\GameTypes.h" />
+    <ClInclude Include="Game\Scenes\Collecting3DScene.h" />
+    <ClInclude Include="Game\Scenes\DodgeFlyScene.h" />
+    <ClInclude Include="Game\Scenes\DodgeScene.h" />
+    <ClInclude Include="Game\Scenes\CollectingScene.h" />
+    <ClInclude Include="Game\Scenes\BattleScene.h" />
+    <ClInclude Include="Game\Scenes\ComboScene.h" />
+    <ClInclude Include="Game\Scenes\counting.h" />
+    <ClInclude Include="Engine\Core\SceneObjects.h" />
+    <ClInclude Include="Engine\DataStructures\Graph.h" />
+    <ClInclude Include="Engine\Math\CollisionPoints.h" />
+    <ClInclude Include="Engine\NavMesh\delaunator.hpp" />
+    <ClInclude Include="Engine\CoreComponents\Ai.h" />
+    <ClInclude Include="Engine\AI\ActionNode.h" />
+    <ClInclude Include="Engine\AI\Node.h" />
+    <ClInclude Include="Engine\AI\Selector.h" />
+    <ClInclude Include="Engine\AI\Sequence.h" />
+    <ClInclude Include="Engine\DataStructures\LinkedList.h" />
+    <ClInclude Include="Engine\Math\Plane.h" />
+    <ClInclude Include="Engine\NavMesh\NavMeshManager.h" />
+    <ClInclude Include="Engine\DataStructures\RingBuffer.h" />
+    <ClInclude Include="Engine\JSONUtility\json.hpp" />
+    <ClInclude Include="Engine\Rendering\DirectX12\D3DRenderer.h" />
+    <ClInclude Include="Engine\Core\EngineProfiling.h" />
+    <ClInclude Include="Engine\Rendering\Common\Renderer.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\ParticleStructs.h" />
+    <ClInclude Include="Engine\Math\Collider.h" />
+    <ClInclude Include="Engine\Math\EulerAngles.h" />
+    <ClInclude Include="Engine\Math\Simplex.h" />
+    <ClInclude Include="Engine\CoreComponents\BoxCollider.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\RadiometryUtility.h" />
+    <ClInclude Include="Engine\CoreComponents\AudioSource.h" />
+    <ClInclude Include="Engine\Core\AudioHandler.h" />
+    <ClInclude Include="Engine\Math\BoundingBox.h" />
+    <ClInclude Include="Engine\Math\CollisionDetection.h" />
+    <ClInclude Include="Engine\Math\CollisionHandler.h" />
+    <ClInclude Include="Engine\Math\OctSpatialPartition.h" />
+    <ClInclude Include="Engine\Math\Ray.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\CommandSignature.h" />
+    <ClInclude Include="Engine\CoreComponents\ColliderComponent.h" />
+    <ClInclude Include="Engine\CoreComponents\ComplexCollider.h" />
+    <ClInclude Include="Game\Components\Player.h" />
+    <ClInclude Include="Engine\CoreComponents\RenderComponent.h" />
+    <ClInclude Include="Engine\CoreComponents\SphereCollider.h" />
+    <ClInclude Include="Game\Scenes\BenScene.h" />
+    <ClInclude Include="Engine\Core\Utility.h" />
+    <ClInclude Include="Engine\ImGui\imconfig.h" />
+    <ClInclude Include="Engine\ImGui\imgui.h" />
+    <ClInclude Include="Engine\ImGui\imgui_impl_dx12.h" />
+    <ClInclude Include="Engine\ImGui\imgui_impl_win32.h" />
+    <ClInclude Include="Engine\ImGui\imgui_internal.h" />
+    <ClInclude Include="Engine\ImGui\imstb_rectpack.h" />
+    <ClInclude Include="Engine\ImGui\imstb_textedit.h" />
+    <ClInclude Include="Engine\ImGui\imstb_truetype.h" />
+    <ClInclude Include="Engine\Math\MathUtility.h" />
+    <ClInclude Include="Engine\Core\Component.h" />
+    <ClInclude Include="Engine\Core\KeyCodes.h" />
+    <ClInclude Include="Engine\Core\MouseCodes.h" />
+    <ClInclude Include="Engine\Math\D3DMath.h" />
+    <ClInclude Include="Engine\Math\Matrix.h" />
+    <ClInclude Include="Engine\Math\Quaternion.h" />
+    <ClInclude Include="Engine\Math\Vector.h" />
+    <ClInclude Include="Engine\Rendering\Common\GraphicsCore.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\BufferAllocator.h" />
+    <ClInclude Include="Engine\Events\ApplicationEvent.h" />
+    <ClInclude Include="Engine\Events\KeyEvent.h" />
+    <ClInclude Include="Engine\Events\MouseEvent.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\Colour.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\Buffers\ColourBuffer.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\Buffers\DepthBuffer.h" />
+    <ClInclude Include="Engine\Core\Camera.h" />
+    <ClInclude Include="Engine\Core\CameraController.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\CommandListManager.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\D3DIncludes.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\DynamicDescriptorHeap.h" />
+    <ClInclude Include="Engine\Core\Input.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\DescriptorAllocator.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\D3DCore.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\Buffers\D3DBuffer.h" />
+    <ClInclude Include="Engine\Core\CoreSystem.h" />
+    <ClInclude Include="Engine\Core\Debug.h" />
+    <ClInclude Include="Engine\Core\GameInterface.h" />
+    <ClInclude Include="Engine\Core\Scene.h" />
+    <ClInclude Include="Engine\Core\Timer.h" />
+    <ClInclude Include="Engine\dxc\dxcapi.h" />
+    <ClInclude Include="Engine\dxc\dxcapi.use.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\Buffers\D3DResource.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\PipelineState.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\Shapes.h" />
+    <ClInclude Include="Engine\Rendering\stb_image.h" />
+    <ClInclude Include="Engine\Utilities\d3dx12.h" />
+    <ClInclude Include="Engine\Events\Event.h" />
+    <ClInclude Include="Engine\Core\OdeumEngine.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\CommandContext.h" />
+    <ClInclude Include="Engine\Core\GameObject.h" />
+    <ClInclude Include="Engine\CoreComponents\Rigidbody.h" />
+    <ClInclude Include="Game\Game1.h" />
+    <ClInclude Include="Game\Scenes\BombTossScene.h" />
+    <ClInclude Include="Game\Scenes\ButtonMashingScene.h" />
+    <ClInclude Include="Game\Scenes\GameScene.h" />
+    <ClInclude Include="Game\Scenes\GGJTestScene.h" />
+    <ClInclude Include="Game\Scenes\GuessScene.h" />
+    <ClInclude Include="Game\Scenes\MapScene.h" />
+    <ClInclude Include="Game\Scenes\RobScene.h" />
+    <ClInclude Include="Game\Scenes\StartScene.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\Model.h" />
+    <ClInclude Include="Engine\CoreComponents\KinematicMovement.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\LightSource.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\ParticleEffect.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\ParticleManager.h" />
+    <ClInclude Include="Engine\Core\JobSystem.h" />
+    <ClInclude Include="Engine\AI\Inverter.h" />
+    <ClInclude Include="Game\Scenes\MultiTaskingScene.h" />
+    <ClInclude Include="Game\GameObjects\Map.h" />
+    <ClInclude Include="Game\Scenes\MenuScene.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Engine\Core\Window.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\RootSignature.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\Buffers\PixelBuffer.h" />
+    <ClInclude Include="Engine\Core\SystemStack.h" />
+    <ClInclude Include="Engine\Core\TestRender.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\SceneGraph.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\TextureManager.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\SamplerDesc.h" />
+    <ClInclude Include="Engine\Rendering\DirectX12\Buffers\ReadbackBuffer.h" />
+    <ClInclude Include="Engine\Math\Transform.h" />
+    <ClInclude Include="Game\Scenes\QuickDrawScene.h" />
+    <ClInclude Include="Game\Components\StatComponent.h" />
+    <ClInclude Include="Game\Scenes\SpherePushingScene.h" />
+    <ClInclude Include="Game\Scenes\TreadmillScene.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Engine\Shaders\ParticleDispatchArgs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">4.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Engine\Shaders\ParticleFinalDispatchArgs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">4.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Engine\Shaders\ParticlePS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Engine\Shaders\ParticleSpawnCS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">4.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Engine\Shaders\ParticleUpdateCS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">4.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Engine\Shaders\ParticleVS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Engine\Shaders\PixelShader.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Engine\Shaders\Present.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Engine\Shaders\ScreenQuad.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Engine\Shaders\VertexShader.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Engine\Resources\Models\Man.dae" />
+    <None Include="Engine\Shaders\ParticleCommon.hlsli" />
+    <None Include="Engine\Shaders\ParticleRS.hlsli" />
+    <None Include="Engine\Shaders\ParticleUpdateUtility.hlsli" />
+    <None Include="Game\GameAssets\GameConfig.json" />
+    <None Include="Game\GameAssets\PlayerStats.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="Engine\Resources\Audio\TestCoin.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Engine\Resources\Textures\Man_Diffuse.png" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

@@ -1,0 +1,46 @@
+{
+  "Stats": {
+    "Health": {
+      "EnumID": 0,
+      "BaseValue": 5,
+      "LinModifiers": {},
+      "MulModifiers": {}
+    },
+    "Defense": {
+      "EnumID": 1,
+      "BaseValue": 5,
+      "LinModifiers": {},
+      "MulModifiers": {}
+    },
+    "Speed": {
+      "EnumID": 2,
+      "BaseValue": 5,
+      "LinModifiers": {},
+      "MulModifiers": {}
+    },
+    "Attack": {
+      "EnumID": 3,
+      "BaseValue": 5,
+      "LinModifiers": {},
+      "MulModifiers": {}
+    },
+    "RockAttack": {
+      "EnumID": 4,
+      "BaseValue": 5,
+      "LinModifiers": {},
+      "MulModifiers": {}
+    },
+    "PaperAttack": {
+      "EnumID": 5,
+      "BaseValue": 5,
+      "LinModifiers": {},
+      "MulModifiers": {}
+    },
+    "ScissorAttack": {
+      "EnumID": 6,
+      "BaseValue": 5,
+      "LinModifiers": {},
+      "MulModifiers": {}
+    }
+  }
+}
